@@ -1,4 +1,4 @@
-﻿USE QLBH;
+﻿	USE QLBH;
 
 -- Xóa dữ liệu các bảng cũ (Nếu có)
 DELETE FROM HoaDon_ChiTiet;
